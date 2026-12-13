@@ -113,12 +113,13 @@
     {
         "slug": "software_use_simulation",
         "title": "Software-use simulation, first software Blender: a user's sentences become steps on the real window, one frame per tick",
-        "date": "2026-11-23",
+        "date": "2026-12-12",
         "status": "completed",
-        "summary": "The digital counterpart of our device simulation. A user's sentence from a listed vocabulary becomes a short program of steps on the real Blender window running under a virtual display: the cursor travels, a menu pops open, an operator runs. Every 1.2-second tick the window is captured as one frame and the scene is read back as a graph, so sub-goals are re-checked every tick instead of latched. Four donut tasks from a public coaching dataset run end to end with stand-in agents (4 of 4 complete every sub-goal); one clip per action shows the vocabulary. Then the two agents go in: a simulated user that speaks and acts from a persona card and an assistant that watches the window and can only talk, with a hidden mistake forced on the user in every run. 8 of 12 runs finish with every sub-goal; the assistant never caught the forced mistake before it was committed (the window shows nothing until the wrong value is set), but it named it afterwards in 11 runs, and the user then recovered in 8 of those.",
+        "summary": "The digital counterpart of our device simulation. A user's sentence becomes steps on the real Blender window, which runs under a virtual display; every 1.2-second tick returns one frame and the scene as a graph, on which the sub-goals are re-checked. Four donut tasks from a public coaching dataset run end to end (4 of 4 complete every sub-goal). With two agents on it, a simulated user who has a hidden mistake forced on them and an assistant that watches the window and can only talk, 8 of 12 runs finish with every sub-goal; the assistant never caught the mistake before it was committed, but named it afterwards in 11 runs, and the user then recovered in 8 of those. In December the action space was cut again into 11 interface verbs (point at, click, drag, scroll, press, type, choose, set, stroke, wait, read) aimed at things named as Blender names them and performed with mouse and keyboard events only: the 40 earlier sentences became shorthand for them, and the same four tasks meet 18 of 18 sub-goals.",
         "stats": [
             "1 software",
             "40 actions",
+            "11 interface verbs",
             "4 tasks",
             "12 episodes",
             "8 won"
