@@ -171,5 +171,25 @@
             "user simulation",
             "simulator"
         ]
+    },
+    {
+        "slug": "offline-vs-streaming",
+        "title": "Streaming model vs. long-video model on streaming and long-video benchmarks",
+        "date": "2026-12-12",
+        "status": "completed",
+        "summary": "Does a streaming model do better on streaming benchmarks, and a long-video model on long-video benchmarks? For AURA and InternVideo3-8B on the same frames: yes, but only by a few points. AURA leads by 7.2 on OVO-Bench and 2.5 on StreamingBench, InternVideo3 by about 4 on Video-MME, and the two tie on the hour-long videos of LVBench. The choice of frames matters too: recent frames add about 7 points on StreamingBench and one frame per second adds about 10 on LVBench, for both models.",
+        "stats": [
+            "4 benchmarks",
+            "9,744 questions",
+            "4 models",
+            "10 runs"
+        ],
+        "tags": [
+            "video",
+            "streaming",
+            "long video",
+            "evaluation",
+            "frame sampling"
+        ]
     }
 ]
